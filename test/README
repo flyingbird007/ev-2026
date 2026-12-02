@@ -1,0 +1,33 @@
+
+This directory is intended for PlatformIO Test Runner and project tests.
+
+Unit Testing is a software testing method by which individual units of
+source code, sets of one or more MCU program modules together with associated
+control data, usage procedures, and operating procedures, are tested to
+determine whether they are fit for use. Unit testing finds problems early
+in the development cycle.
+
+More information about PlatformIO Unit Testing:
+- https://docs.platformio.org/en/latest/advanced/unit-testing/index.html
+
+
+encoder tests:
+
+manually turn the wheels and verify that the encoder counts are as expected
+10 revolutions:
+
+Right wheel: 14355, 14365, 14376: average 14365.3, single revolutions: 1437
+Left wheel: 14375, 14358, 14376: average 14369.7, single revolutions: 1437
+
+Right wheel: -14358, -14375, -14368: average -14367.0, single revolutions: 1437
+Left wheel: -14369, -14377, -14377: average -14374.3, single revolutions: 1437
+
+
+encoder tests with new motors
+
+Right wheel: 14375, 14375, 14375, 14363: average 14372.0, single revolutions: 1437.2
+Left wheel: 14363, 14360, 14376, 14363: average 14365.8, single revolutions: 1436.6
+
+Right wheel: -14374, -14368, -14367, -14367: average -14368.0, single revolutions: 1436.8
+Left wheel: -14363, -14364, -14370, -14372, -14368: average -14369.4, single revolutions: 1436.9
+
